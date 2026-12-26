@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- The app icon, simplified to stay clear at 16 pixels -->
+  <clipPath id="c"><rect width="1024" height="1024" rx="236"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect width="1024" height="1024" fill="#E8C87A"/>
+    <rect width="1024" height="280" fill="#C9440A"/>
+  </g>
+  <g fill="#E8C87A">
+    <circle cx="256" cy="140" r="56"/>
+    <circle cx="512" cy="140" r="56"/>
+    <circle cx="768" cy="140" r="56"/>
+  </g>
+  <circle cx="512" cy="648" r="320" fill="#D4A843"/>
+  <g stroke="#5C2A04" stroke-linecap="round">
+    <path d="M512 648 330 516" stroke-width="88"/>
+    <path d="M512 648 752 570" stroke-width="68"/>
+  </g>
+</svg>
