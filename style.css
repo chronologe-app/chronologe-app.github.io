@@ -180,6 +180,35 @@ figure.shot img {
   background: var(--surface);
 }
 
+/* Demo videos: 2x files shown at 280px wide, like the screenshots. */
+figure.shot video {
+  display: block;
+  width: 280px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 560 / 1348;
+  margin: 0 auto;
+  border-radius: 26px;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+}
+
+figure.shot figcaption {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+/* Two videos side by side, stacking on a phone so they stay readable. */
+.videos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 16px;
+}
+
+.videos figure.shot { flex: 0 1 280px; }
+
 /* Two screenshots side by side, shrinking together on a phone. */
 .shots {
   display: flex;
