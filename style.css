@@ -170,6 +170,9 @@ figure.shot {
   text-align: center;
 }
 
+/* Room above a video that the app's help links to. */
+figure.shot[id] { scroll-margin-top: 1rem; }
+
 figure.shot img {
   width: 280px;
   max-width: 100%;

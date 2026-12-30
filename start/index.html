@@ -23,6 +23,7 @@
 
     <p>Chronologe has three tabs: <strong>Events</strong>, <strong>Countdowns</strong>, and the <strong>Calculator</strong>. Each one also has its own help page in Settings.</p>
     <p>The short videos on this page have captions and no sound.</p>
+    <!-- Chronologe's in-app help links to the videos by these ids, so don't rename or remove them. -->
 
     <h2>Add an event</h2>
     <p>On the Events tab, tap <strong>+</strong> and give the event a title and a date. It can be in the past or the future. Choose the units you want to see: years, months, weeks, days (or business days), hours, minutes, and seconds. Turn off Include Time for birthdays and anniversaries, where only the date matters.</p>
@@ -31,7 +32,7 @@
       <img src="/start/images/events.jpg" width="280" height="608" alt="The Events list, showing how long ago or how far away each event is.">
     </figure>
     <p>To get reminders, edit the event and tap <strong>Notifications</strong>. Each reminder tells you how long it's been, or how long is left.</p>
-    <figure class="shot">
+    <figure class="shot" id="reminders">
       <video src="/videos/yearly-reminder.mp4" poster="/videos/yearly-reminder.jpg" width="280" height="674" controls muted playsinline preload="none" aria-label="Video: turning on a yearly reminder for an event."></video>
       <figcaption>Set a yearly reminder (27 seconds)</figcaption>
     </figure>
@@ -39,17 +40,17 @@
     <h2>Tap an event</h2>
     <p>Tapping an event opens its Occurrences sheet. At the top is the time between the event and right now. <strong>Tap that value to change its units</strong>: a row of unit pills appears, and tapping a pill turns that unit on or off. To use the new units in the list and in reminders too, tap <strong>Use in List</strong>.</p>
     <div class="videos">
-      <figure class="shot">
+      <figure class="shot" id="units">
         <video src="/videos/weeks-in-the-house.mp4" poster="/videos/weeks-in-the-house.jpg" width="280" height="674" controls muted playsinline preload="none" aria-label="Video: changing an event's units to weeks and days, then using them in the list."></video>
         <figcaption>Change the units (25 seconds)</figcaption>
       </figure>
-      <figure class="shot">
+      <figure class="shot" id="business-days">
         <video src="/videos/weekdays-until-school-is-out.mp4" poster="/videos/weekdays-until-school-is-out.jpg" width="280" height="674" controls muted playsinline preload="none" aria-label="Video: switching an event from days to business days."></video>
         <figcaption>Count only weekdays (18 seconds)</figcaption>
       </figure>
     </div>
     <p>Below that, step through the event's past and future occurrences, yearly, monthly, or weekly. Each one shows how far away it is and the date it falls on. On iPad and Mac, the occurrences appear beside the list when there's room for both.</p>
-    <figure class="shot">
+    <figure class="shot" id="occurrences">
       <video src="/videos/maya-turns-10.mp4" poster="/videos/maya-turns-10.jpg" width="280" height="674" controls muted playsinline preload="none" aria-label="Video: stepping through an event's future occurrences to find a tenth birthday."></video>
       <figcaption>See future birthdays (14 seconds)</figcaption>
     </figure>
@@ -58,7 +59,7 @@
     <h2>Run a countdown</h2>
     <p>A countdown is a timer you control. On the Countdowns tab, tap <strong>+</strong>, set a duration, and tap <strong>Start</strong>. Tap a countdown to see it as a large clock, with Pause and Reset.</p>
     <p>While it runs, the countdown appears on the Lock Screen and in the Dynamic Island; tap it there to open it in Chronologe. When it reaches zero, Chronologe alerts you, even with a Focus on. On iOS 26 and later it sounds an alarm, so you hear it even if your iPhone is silenced; to get a quiet notification instead, turn off <strong>Sound in Silent Mode</strong> in Settings. iOS limits a Live Activity to about 8 hours, so a longer countdown shows one once you open the app with 8 hours or less to go. On a Mac, there's no alarm or Live Activity; you get an ordinary notification at zero.</p>
-    <figure class="shot">
+    <figure class="shot" id="countdown">
       <video src="/videos/pasta-countdown.mp4" poster="/videos/pasta-countdown.jpg" width="280" height="674" controls muted playsinline preload="none" aria-label="Video: starting a countdown, then following it in the Dynamic Island and on the Lock Screen."></video>
       <figcaption>Follow a countdown (23 seconds)</figcaption>
     </figure>
@@ -66,11 +67,11 @@
     <h2>Calculate with dates</h2>
     <p>The Calculator measures the time between two dates, or finds the date you reach by adding or subtracting time. Either date can come from one of your events: tap <strong>Choose from Events</strong>. In Offset mode, you can save the result as a new event.</p>
     <div class="videos">
-      <figure class="shot">
+      <figure class="shot" id="difference">
         <video src="/videos/between-two-events.mp4" poster="/videos/between-two-events.jpg" width="280" height="674" controls muted playsinline preload="none" aria-label="Video: measuring the time between two events in the Calculator."></video>
         <figcaption>Compare two events (22 seconds)</figcaption>
       </figure>
-      <figure class="shot">
+      <figure class="shot" id="offset">
         <video src="/videos/90-days-from-now.mp4" poster="/videos/90-days-from-now.jpg" width="280" height="674" controls muted playsinline preload="none" aria-label="Video: finding the date 90 days from now, then creating an event from it."></video>
         <figcaption>Find a date (25 seconds)</figcaption>
       </figure>
